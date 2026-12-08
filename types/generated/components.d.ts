@@ -98,7 +98,7 @@ export interface ContentRichText extends Struct.ComponentSchema {
 }
 
 declare module '@strapi/strapi' {
-  export module Public {
+  export namespace Public {
     export interface ComponentSchemas {
       'content.blog-posts': ContentBlogPosts;
       'content.calendar': ContentCalendar;
