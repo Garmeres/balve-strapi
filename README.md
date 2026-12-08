@@ -4,7 +4,7 @@ Headless CMS for [Garmeres](https://garmeres.com), built on [Strapi 5](https://s
 
 - **Database:** SQLite, backed up to S3 on a schedule
 - **Media uploads:** Hetzner Object Storage (S3-compatible)
-- **Runtime:** Node 20, deployed as a container on Kubernetes
+- **Runtime:** Node 24, deployed as a container on Kubernetes (local development requires Node 22 through 24)
 
 ## Local development
 
